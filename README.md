@@ -27,7 +27,7 @@ Also MariaDB, DigitalOcean, PHPUnit, Laravel Dusk and Claude Code.
 
 | When | Where | Role | What it taught me |
 |---|---|---|---|
-| 2026 – now | Grand Wizard Tech | Senior Full Stack Developer | owning a platform for 30+ companies end to end, now rebuilding it as v2 |
+| 2026 – now | Grand Wizard Tech | Senior Full Stack Developer | owning a platform for 30+ companies end to end, rebuilt as v2, live since October 2026 |
 | 2025 | Araken | Senior Software Developer (contract) | PHP 5 to 8.4 in one month, and leading senior developers |
 | 2022 – 2025 | Swipe | Software Developer | two payment gateway modules from scratch, test-first |
 | 2021 | Laragate | Software Developer | payment and billing APIs in NestJS and Laravel |
